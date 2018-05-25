@@ -1,16 +1,34 @@
-### Autorization
+**Документация по iiko API расположена [здесь.](http://help.iiko.ru/articles/#!api-documentations/getting-started)**
+
+# iikoAPIServer - лицензия серверного API**
+
+_Внимание: при авторизации вы занимаете один слот лицензии. Token, который вы получаете при авторизации, можно использовать до того момента, пока он не протухнет ( не перестанет работать). И если у вас только одна лицензия сервера, а вы уже получили token, следующее обращение к серверу за token-ом вызовет ошибку. Если вам негде хранить token при работе с сервером API, рекомендуем вам разлогиниться, что приводит к отпусканию лицензии._
+
+### 1. Авторизация (получение токена)
+
+```python
+from Pyiiko.server import *
+
+iiko.token()    
+```
+Ответ:
 
 ```python
     
-token() #get token for autorization
+Получен новый токен: xxx2d3e4-e267-c40f-b9ed-4cd0784af8d7
     
 ```
 
-### Delete token
+### 2. Выход
 
 ```python
-    
-quit(token) #delete token
-    
+from Pyiiko.server import *
+
+iiko.quit(token)    
 ```
-_token_ - your token
+Ответ:
+
+```python
+Выход осуществлен
+```
+
