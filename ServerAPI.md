@@ -19,7 +19,7 @@ iiko.token()
     
 ```
 
-### 2. Выход
+### 2. Уничнотежние токена
 
 ```python
 from Pyiiko.server import *
@@ -31,4 +31,14 @@ iiko.quit(token)
 ```python
 Выход осуществлен
 ```
+
+### 2. Иерархия подразделений
+_Все подразделения по типам в виде структуры в виде XML_
+
+```python
+iiko.departments(token)    
+```
+Ответ:
+
+> xml файл
 
