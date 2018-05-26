@@ -42,3 +42,18 @@ iiko.departments(token)
 
 > xml файл
 
+### 3. Список складов
+
+```python
+iiko.stores(token)    
+```
+Ответ:
+> Все склады ТП в виде структуры corporateItemDto
+
+### 4. Список групп и отделений
+
+```python
+iiko.groups(token)    
+```
+Ответ:
+> Все группы отделений, отделения и точки продаж ТП в виде структуры groupDto
