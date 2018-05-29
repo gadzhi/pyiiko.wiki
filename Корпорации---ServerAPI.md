@@ -1,8 +1,6 @@
 ### 1. Иерархия подразделений
 
 ```python
-from Pyiiko.server import *
-
 # Параметр token - полученный токен 
 iiko.departments(token)    
 ```
