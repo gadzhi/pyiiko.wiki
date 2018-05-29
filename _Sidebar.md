@@ -1,5 +1,5 @@
-## Must read
-1. [Introduction to the API](https://github.com/python-telegram-bot/python-telegram-bot/wiki/Introduction-to-the-API)
+## Содержание
+1. [API нас сайте iiko](http://help.iiko.ru/articles/#!api-documentations/getting-started)
 
 ## Extensions
 1. [Tutorial: Your first bot](https://github.com/python-telegram-bot/python-telegram-bot/wiki/Extensions-%E2%80%93-Your-first-Bot)
