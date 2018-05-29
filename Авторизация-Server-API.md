@@ -23,8 +23,6 @@ iiko = IikoServer(ip='test.iiko.ru', port="8080",
 ### 1. Авторизация (получение токена)
 
 ```python
-from Pyiiko.server import *
-
 iiko.token()    
 ```
 Ответ:
@@ -36,8 +34,6 @@ iiko.token()
 ### 2. Уничнотежние токена
 
 ```python
-from Pyiiko.server import *
-
 iiko.quit(token)    
 ```
 Ответ:
