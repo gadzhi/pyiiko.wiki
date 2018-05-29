@@ -1,8 +1,8 @@
 ## Содержание
 1. [API нас сайте iiko](http://help.iiko.ru/articles/#!api-documentations/getting-started)
 
-## Extensions
-1. [Tutorial: Your first bot](https://github.com/python-telegram-bot/python-telegram-bot/wiki/Extensions-%E2%80%93-Your-first-Bot)
+## Server API
+1. [Авторизация](https://github.com/gadzhi/pyiiko/wiki/Авторизация-Server-API)
 2. [Job Queue](https://github.com/python-telegram-bot/python-telegram-bot/wiki/Extensions-%E2%80%93-JobQueue)
 3. [Types of Handlers](https://github.com/python-telegram-bot/python-telegram-bot/wiki/Types-Of-Handlers)
 4. [Advanced Filters](https://github.com/python-telegram-bot/python-telegram-bot/wiki/Extensions-%E2%80%93-Advanced-Filters)
