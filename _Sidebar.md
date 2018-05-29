@@ -3,8 +3,8 @@
 2. [Документация на сайте iiko](http://help.iiko.ru/articles/#!api-documentations/getting-started)
 
 ## Server API
-1. [Корпорации](https://github.com/gadzhi/pyiiko/wiki/Авторизация-Server-API)
-2. [Job Queue](https://github.com/python-telegram-bot/python-telegram-bot/wiki/Extensions-%E2%80%93-JobQueue)
+1. [Авторизация](https://github.com/gadzhi/pyiiko/wiki/Авторизация-Server-API)
+2. [Корпорации](https://github.com/gadzhi/pyiiko/wiki/Корпорации---ServerAPI)
 3. [Types of Handlers](https://github.com/python-telegram-bot/python-telegram-bot/wiki/Types-Of-Handlers)
 4. [Advanced Filters](https://github.com/python-telegram-bot/python-telegram-bot/wiki/Extensions-%E2%80%93-Advanced-Filters)
 5. [Avoiding flood limits](https://github.com/python-telegram-bot/python-telegram-bot/wiki/Avoiding-flood-limits)
