@@ -10,6 +10,14 @@ class IikoServer(ip, port, login, password)
 * **login (```str```)** - имя пользователя
 * **password (```str```)** - пароль
 
+Создаем экземпляр класса:
+```python
+from Pyiiko.server import *
+
+iiko = IikoServer(ip='test.iiko.ru', port="8080",
+                  login='admin', password='admin')
+```
+
 ### 1. Авторизация (получение токена)
 
 ```python
@@ -28,6 +36,17 @@ iiko.token()
 ```python
 from Pyiiko.server import *
 
+iiko.quit(token)    
+```
+Ответ:
+
+```python
+Выход осуществлен
+```
+
+### 3. Версия iiko
+
+```python
 iiko.quit(token)    
 ```
 Ответ:
