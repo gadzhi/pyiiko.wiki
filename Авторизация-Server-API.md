@@ -18,6 +18,8 @@ iiko = IikoServer(ip='test.iiko.ru', port="8080",
                   login='admin', password='admin')
 ```
 
+***
+
 ### 1. Авторизация (получение токена)
 
 ```python
@@ -47,10 +49,10 @@ iiko.quit(token)
 ### 3. Версия iiko
 
 ```python
-iiko.quit(token)    
+iiko.version()    
 ```
 Ответ:
 
 ```python
-Выход осуществлен
+5.1.1.0
 ```
