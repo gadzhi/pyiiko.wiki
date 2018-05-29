@@ -1,5 +1,6 @@
 ## Содержание
-1. [API нас сайте iiko](http://help.iiko.ru/articles/#!api-documentations/getting-started)
+1. [С чего начать?](https://github.com/gadzhi/pyiiko/wiki/Как-начать-работать%3F)
+2. [API нас сайте iiko](http://help.iiko.ru/articles/#!api-documentations/getting-started)
 
 ## Server API
 1. [Авторизация](https://github.com/gadzhi/pyiiko/wiki/Авторизация-Server-API)
