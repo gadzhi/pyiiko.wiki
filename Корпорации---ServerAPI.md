@@ -53,3 +53,23 @@ iiko.departments(token)
 </xs:schema>
 ```
 </details>
+
+
+**Типы подразделений**
+<table>
+<tr>
+  <td><b>Код</b></td>
+  <td><b>Название</b></td>
+</tr>
+  <td>CORPORATION</td>
+  <td>Корпорация</td>
+</tr>
+<tr>
+  <td>JURPERSON</td>
+  <td>Юрлицо</td>
+</tr>
+<tr>
+  <td>ORGDEVELOPMENT</td>
+  <td>Структурное подразделение</td>
+</tr>
+</table>
