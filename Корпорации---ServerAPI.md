@@ -20,9 +20,9 @@
 </table>
 
 ```python
-# Параметр token - полученный токен 
 iiko.departments(token)    
 ```
+**token** - раннее полученный token с помощью метода _token_
  <details>
   <summary>Структура ответа XSD</summary>
 
@@ -72,3 +72,23 @@ iiko.departments(token)
 </xs:schema>
 ```
 </details>
+
+***
+
+### 2. Список складов
+
+```python
+iiko.stores(token)    
+```
+**token** - раннее полученный token с помощью метода _token_
+
+***
+
+### 3. Список групп и отделений
+
+```python
+iiko.groups(token)    
+```
+**token** - раннее полученный token с помощью метода _token_
+
+_В группе отделений может быть несколько точек продаж, но главная касса (свойство groupDto/pointOfSaleDtoes/pointOfSaleDto/main=true) может быть подключена только к одной из них.В iikoChain информация о кассе точки продаж (groupDto/pointOfSaleDtoes/pointOfSaleDto/cashRegisterInfo) может отсутствовать._
